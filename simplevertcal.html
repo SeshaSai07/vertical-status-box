@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vertical Stats Box </title>
+
+  <style>
+
+    body{
+      margin:0;
+      padding:40px;
+      background:#ffffff;
+      font-family:Arial, sans-serif;
+      color:#2b1b3a;
+      display:flex;
+      justify-content:center;   
+      align-items:center;       
+      height:100vh;
+    }
+
+   
+    .vertical-card{
+      width:220px;
+      height:540px;
+      background:#cbb6f0;           
+      border-radius:20px;
+      padding:26px 18px;
+      box-sizing:border-box;
+      box-shadow:0 10px 30px rgba(0,0,0,0.12);
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+      align-items:center;
+    }
+
+    .title{
+      font-weight:700;
+      text-align:center;
+      font-size:18px;
+      line-height:1.2;
+      color:#3a2350;
+      margin-top:0;
+    }
+
+    .tiles{
+      width:100%;
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      flex:1;
+      overflow:auto;
+    }
+
+    .tile{
+      width:86%;
+      background:#ffffff;
+      border-radius:10px;
+      padding:15px 18px;
+      box-shadow:0 5px 14px rgba(0,0,0,0.1);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:8px;
+    }
+
+    .label{
+      margin:0;
+      font-size:13px;
+      color:#6b5875;
+      text-align:center;
+    }
+
+    .value{
+      margin:0;
+      font-weight:800;
+      font-size:26px;
+      color:#111;
+    }
+
+    .large .value{
+      font-size:30px;
+    }
+    .footer{
+      font-size:12px;
+      text-align:center;
+      color:#555;
+      padding-top:6px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="vertical-card">
+    <h2 class="title">Highest &<br>Average CTC</h2>
+
+    <div class="tiles">
+
+      <div class="tile large">
+        <p class="label">Expected Increase in<br>Salary Potential</p>
+        <p class="value">60%</p>
+      </div>
+
+      <div class="tile large">
+        <p class="label">Average CTC</p>
+        <p class="value">₹6.1 LPA</p>
+      </div>
+
+      <div class="tile large">
+        <p class="label">Highest CTC</p>
+        <p class="value">₹36 LPA</p>
+      </div>
+
+    </div>
+
+    <div class="footer">Placement Report • 2024</div>
+  </div>
+
+</body>
+</html>
